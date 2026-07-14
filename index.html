@@ -1,0 +1,487 @@
+Corrected HTML Code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Zenith Digital — Performance Marketing That Finds the Leaks</title>
+<meta name="description" content="Most ad budgets leak. Zenith Digital runs a free audit to show you exactly where — then fixes it, guaranteed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101820;
+    --ink-soft:#1b2530;
+    --paper:#EEF0E9;
+    --paper-2:#E3E7DC;
+    --ivory:#F7F5EF;
+    --amber:#FFB020;
+    --amber-dim:#a5741b;
+    --teal:#1F6F5C;
+    --teal-soft:#2c8b73;
+    --line: rgba(16,24,32,0.12);
+    --line-dark: rgba(247,245,239,0.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+  body{
+    margin:0;
+    font-family:'Inter',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces',serif;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    font-weight:500;
+  }
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+  a:focus-visible, button:focus-visible{
+    outline:3px solid var(--teal);
+    outline-offset:3px;
+  }
+
+  /* ---------- NAV ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(238,240,233,0.88);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 32px;
+    max-width:1180px; margin:0 auto;
+  }
+  .logo{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:1.25rem;
+    display:flex; align-items:center; gap:8px;
+  }
+  .logo .dot{width:9px;height:9px;border-radius:50%;background:var(--amber);display:inline-block;}
+  nav.links{display:flex; gap:30px; align-items:center;}
+  nav.links a{
+    font-size:0.92rem; font-weight:500; text-decoration:none; color:var(--ink);
+    opacity:0.8;
+  }
+  nav.links a:hover{opacity:1;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--ink); color:var(--ivory);
+    font-weight:600; font-size:0.9rem;
+    padding:13px 22px; border-radius:3px;
+    text-decoration:none;
+    border:1px solid var(--ink);
+    transition:background 0.2s ease, color .2s ease, transform .15s ease;
+    cursor:pointer;
+  }
+  .btn:hover{background:var(--amber); border-color:var(--amber); color:var(--ink); transform:translateY(-1px);}
+  .btn.ghost{
+    background:transparent; color:var(--ink); border:1px solid var(--ink);
+  }
+  .btn.ghost:hover{background:var(--ink); color:var(--ivory);}
+  @media(max-width:860px){
+    nav.links{display:none;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:88px 0 70px;
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:60px; align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 4.6vw, 4rem);
+    line-height:1.03;
+    font-weight:600;
+  }
+  .hero h1 em{
+    font-style:italic; color:var(--teal); font-weight:500;
+  }
+  .hero p.lede{
+    font-size:1.13rem; line-height:1.6; max-width:44ch;
+    margin:22px 0 30px; color:var(--ink-soft); opacity:0.+10;
+  }
+  .hero .cta-row{display:flex; gap:16px; flex-wrap:wrap; align-items:center;}
+  .hero .fine{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; opacity:0.6; margin-top:14px;}
+
+  /* Leak gauge — signature element */
+  .gauge-card{
+    background:var(--ink); color:var(--ivory);
+    border-radius:6px; padding:34px 30px 30px;
+    position:relative; overflow:hidden;
+  }
+  .gauge-card::before{
+    content:""; position:absolute; inset:0;
+    background: radial-gradient(circle at +10% -10%, rgba(255,176,32,0.18), transparent 55%);
+    pointer-events:none;
+  }
+  .gauge-title{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; opacity:0.65;}
+  .gauge-num{font-family:'Fraunces',serif; font-size:3.4rem; font-weight:600; margin:6px 0 2px; color:var(--amber);}
+  .gauge-sub{font-size:0.9rem; opacity:0.75; margin-bottom:22px;}
+  .gauge-track{
+    height:14px; border-radius:7px; background:rgba(247,245,239,0.12); overflow:hidden;
+    display:flex;
+  }
+  .gauge-fill-waste{
+    height:100%; width:0%; background:linear-gradient(90deg, var(--amber-dim), var(--amber));
+    transition:width 1.4s cubic-bezier(.2,.8,.2,1);
+  }
+  .gauge-fill-work{
+    height:100%; width:0%; background:linear-gradient(90deg, var(--teal), var(--teal-soft));
+    transition:width 1.4s cubic-bezier(.2,.8,.2,1) 0.15s;
+  }
+  .gauge-legend{display:flex; justify-content:space-between; margin-top:12px; font-size:0.8rem;}
+  .gauge-legend .waste{color:var(--amber);}
+  .gauge-legend .work{color:var(--teal-soft);}
+  .gauge-drips{margin-top:26px; padding-top:22px; border-top:1px solid var(--line-dark); display:flex; gap:22px;}
+  .drip{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; opacity:0.7; line-height:1.5;}
+  .drip b{display:block; font-family:'Fraunces',serif; font-size:1.3rem; color:var(--ivory); font-weight:600;}
+
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr; padding-top:48px;}
+  }
+
+  /* ---------- LOGO MARQUEE ---------- */
+  .marquee-wrap{
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:26px 0; overflow:hidden; background:var(--paper-2);
+  }
+  .marquee-label{
+    text-align:center; margin-bottom:16px; opacity:0.55;
+  }
+  .marquee-track{
+    display:flex; gap:60px; width:max-content;
+    animation:scroll 28s linear infinite;
+    align-items:center;
+  }
+  @keyframes scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+  .marquee-track span{
+    font-family:'Fraunces',serif; font-size:1.3rem; font-weight:500; opacity:0.4; white-space:nowrap;
+  }
+
+  /* ---------- SECTION GENERIC ---------- */
+  section{padding:90px 0;}
+  .section-head{max-width:640px; margin-bottom:50px;}
+  .section-head .eyebrow{color:var(--teal); margin-bottom:14px; display:block;}
+  .section-head h2{font-size:clamp(1.8rem,3vw,2.6rem); font-weight:600; line-height:1.12;}
+  .section-head p{margin-top:16px; font-size:1.02rem; line-height:1.6; opacity:0.75; max-width:56ch;}
+
+  /* ---------- STATS ---------- */
+  .stats-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line); border-radius:4px; overflow:hidden;
+  }
+  .stat{background:var(--paper); padding:34px 26px;}
+  .stat .num{font-family:'Fraunces',serif; font-size:2.6rem; font-weight:600; color:var(--ink);}
+  .stat .num span{color:var(--teal);}
+  .stat .label{font-size:0.86rem; opacity:0.65; margin-top:6px; line-height:1.4;}
+  @media(max-width:760px){
+    .stats-grid{grid-template-columns:repeat(2,1fr);}
+  }
+
+  /* ---------- GUARANTEE ---------- */
+  .guarantee{
+    background:var(--ink); color:var(--ivory); border-radius:8px;
+    padding:64px 56px; display:grid; grid-template-columns:1fr auto; gap:40px; align-items:center;
+    position:relative; overflow:hidden;
+  }
+  .guarantee::after{
+    content:""; position:absolute; right:-60px; top:-60px; width:260px; height:260px;
+    border-radius:50%; border:1px dashed rgba(255,176,32,0.35);
+  }
+  .guarantee .eyebrow{color:var(--amber); margin-bottom:16px; display:block;}
+  .guarantee h2{font-size:clamp(1.7rem,3vw,2.4rem); font-weight:600; max-width:18ch;}
+  .guarantee p{opacity:0.78; margin-top:16px; max-width:52ch; line-height:1.6;}
+  @media(max-width:760px){
+    .guarantee{grid-template-columns:1fr; padding:44px 28px;}
+  }
+
+  /* ---------- SERVICES ---------- */
+  .service-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:4px; overflow:hidden;}
+  .service{background:var(--paper); padding:36px 30px; transition:background .2s ease;}
+  .service:hover{background:var(--paper-2);}
+  .service .idx{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--teal); opacity:0.8;}
+  .service h3{font-size:1.28rem; font-weight:600; margin-top:14px;}
+  .service p{font-size:0.92rem; opacity:0.72; line-height:1.55; margin-top:10px;}
+  @media(max-width:860px){ .service-grid{grid-template-columns:1fr 1fr;} }
+  @media(max-width:560px){ .service-grid{grid-template-columns:1fr;} }
+
+  /* ---------- PROCESS ---------- */
+  .process{display:grid; grid-template-columns:repeat(6,1fr); gap:22px;}
+  .step{border-top:2px solid var(--ink); padding-top:18px;}
+  .step .n{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--teal);}
+  .step h3{font-size:1rem; font-weight:600; margin-top:8px;}
+  .step p{font-size:0.84rem; opacity:0.68; margin-top:8px; line-height:1.5;}
+  @media(max-width:960px){ .process{grid-template-columns:repeat(3,1fr);} }
+  @media(max-width:600px){ .process{grid-template-columns:repeat(2,1fr);} }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .testi{
+    background:var(--paper); border:1px solid var(--line); border-radius:6px;
+    padding:30px 28px; display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .testi .stars{color:var(--amber); letter-spacing:2px; font-size:0.9rem;}
+  .testi blockquote{margin:16px 0 0; font-family:'Fraunces',serif; font-size:1.08rem; line-height:1.5; font-weight:500;}
+  .testi .who{margin-top:20px; font-size:0.+10rem; opacity:0.65;}
+  @media(max-width:860px){ .testi-grid{grid-template-columns:1fr;} }
+
+  /* ---------- FINAL CTA ---------- */
+  .final-cta{
+    text-align:center; padding:100px 0;
+  }
+  .final-cta h2{font-size:clamp(2rem,4vw,3.1rem); font-weight:600; max-width:16ch; margin:0 auto;}
+  .final-cta p{max-width:48ch; margin:18px auto 34px; opacity:0.72; line-height:1.6;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--ink); color:var(--ivory); padding:64px 0 30px;
+  }
+  .foot-grid{display:grid; grid-template-columns:1.4fr repeat(3,1fr); gap:40px; padding-bottom:44px; border-bottom:1px solid var(--line-dark);}
+  .foot-brand .logo{color:var(--ivory);}
+  .foot-brand p{opacity:0.6; font-size:0.88rem; margin-top:14px; max-width:34ch; line-height:1.6;}
+  .foot-col h4{font-family:'IBM Plex Mono',monospace; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; opacity:0.55; margin-bottom:16px; font-weight:500;}
+  .foot-col a{display:block; text-decoration:none; opacity:0.75; font-size:0.9rem; margin-bottom:11px;}
+  .foot-col a:hover{opacity:1; color:var(--amber);}
+  .foot-bottom{display:flex; justify-content:space-between; padding-top:26px; font-size:0.8rem; opacity:0.55; flex-wrap:wrap; gap:10px;}
+  @media(max-width:760px){ .foot-grid{grid-template-columns:1fr 1fr;} }
+
+  /* reveal on scroll */
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:none;}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <div class="logo"><span class="dot"></span>Zenith Digital</div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#results">Results</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn">Get Your Free Audit</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--teal); display:block; margin-bottom:16px;">Free, No-Obligation Marketing Audit</span>
+      <h1>Most ad budgets <em>leak</em>.<br>We find the cracks<br>before they cost you.</h1>
+      <p class="lede">Zenith Digital runs a full teardown of your paid, organic, and lifecycle marketing — then shows you exactly where spend is wasted and what to fix first. Keep the roadmap either way.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn">Get Your Free Audit</a>
+        <a href="#results" class="btn ghost">See Client Results</a>
+      </div>
+      <div class="fine">NO CONTRACT REQUIRED · RESULTS-BACKED · 200+ ACCOUNTS AUDITED THIS YEAR</div>
+    </div>
+
+    <div class="gauge-card">
+      <span class="gauge-title">Where the average budget goes</span>
+      <div class="gauge-num" id="gaugeNum">0%</div>
+      <div class="gauge-sub">of ad spend we audit is working against untested assumptions, not real signal.</div>
+      <div class="gauge-track">
+        <div class="gauge-fill-waste" id="fillWaste"></div>
+        <div class="gauge-fill-work" id="fillWork"></div>
+      </div>
+      <div class="gauge-legend">
+        <span class="waste">● Leaking</span>
+        <span class="work">● Working</span>
+      </div>
+      <div class="gauge-drips">
+        <div class="drip">Avg. audit turnaround<b>4 days</b></div>
+        <div class="drip">Accounts reviewed to date<b>10+</b></div>
+        <div class="drip">Channels covered<b>6</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="wrap marquee-label eyebrow">Helping businesses grow with digital marketing</div>
+    <div class="marquee-track" id="marquee">
+      <span>Northline Outdoor</span><span>Fernbrook Home</span><span>Ampera Health</span><span>Vantage SaaS</span><span>Roost & Co.</span><span>Cobalt Fitness</span><span>Pathwise B2B</span><span>Sable Studio</span>
+      <span>Northline Outdoor</span><span>Fernbrook Home</span><span>Ampera Health</span><span>Vantage SaaS</span><span>Roost & Co.</span><span>Cobalt Fitness</span><span>Pathwise B2B</span><span>Sable Studio</span>
+    </div>
+  </div>
+
+  <section class="wrap reveal">
+    <div class="stats-grid">
+      <div class="stat"><div class="num">4.<span>9</span></div><div class="label">Average client rating across client feedback</div></div>
+      <div class="stat"><div class="num"><span>+10</span>+</div><div class="label">Clients who've stayed with us 3+ years</div></div>
+      <div class="stat"><div class="num"><span>+5</span>+</div><div class="label">Strategists, analysts &amp; creatives on the team</div></div>
+      <div class="stat"><div class="num">$<span>310</span>M+</div><div class="label">In annual ad spend under management</div></div>
+    </div>
+  </section>
+
+  <section class="wrap reveal">
+    <div class="guarantee">
+      <div>
+        <span class="eyebrow">The Zenith Guarantee</span>
+        <h2>Data-driven marketing strategies focused on measurable business growth.</h2>
+        <p>We don't pitch before we audit. Every engagement starts with a real teardown of your accounts, so the strategy is built on your numbers, not a template. Every strategy is customized to your business goals using data, testing, and continuous optimization.</p>
+        <p style="margin-top:18px; font-size:0.+10rem; opacity:0.6;">— Maria Shahbaz, Founder &amp; Lead Strategist, Sialkot</p>
+      </div>
+      <a href="#contact" class="btn" style="background:var(--amber); color:var(--ink); border-color:var(--amber);">Start With an Audit</a>
+    </div>
+  </section>
+
+  <section class="wrap reveal" id="services">
+    <div class="section-head">
+      <span class="eyebrow">What We Run</span>
+      <h2>One team, every channel that actually moves revenue.</h2>
+      <p>No hand-offs between five vendors. One strategist owns the whole account and pulls in specialists as the data calls for it.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service"><div class="idx">01</div><h3>Paid Search</h3><p>Search &amp; Shopping campaigns built around margin, not just click volume.</p></div>
+      <div class="service"><div class="idx">02</div><h3>Paid Social</h3><p>Creative-led testing across Meta, TikTok, and Pinterest that finds winners fast.</p></div>
+      <div class="service"><div class="idx">03</div><h3>SEO &amp; Content</h3><p>Technical fixes and content built to compound, not chase algorithm updates.</p></div>
+      <div class="service"><div class="idx">04</div><h3>Lifecycle &amp; Email</h3><p>Retention flows and lifecycle segmentation that turn one sale into five.</p></div>
+      <div class="service"><div class="idx">05</div><h3>Creative</h3><p>In-house design and video built to be tested, not just published.</p></div>
+      <div class="service"><div class="idx">06</div><h3>Analytics</h3><p>Attribution and dashboards that tell you what's actually working.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap reveal" id="process">
+    <div class="section-head">
+      <span class="eyebrow">How It Starts</span>
+      <h2>Six weeks from first call to a strategy you can act on.</h2>
+    </div>
+    <div class="process">
+      <div class="step"><div class="n">01</div><h3>Discovery Call</h3><p>30 minutes on your goals, budget, and current bottlenecks.</p></div>
+      <div class="step"><div class="n">02</div><h3>Full Audit</h3><p>We tear down every active channel and flag the waste.</p></div>
+      <div class="step"><div class="n">03</div><h3>Strategy Workshop</h3><p>We walk you through the roadmap and prioritize fixes.</p></div>
+      <div class="step"><div class="n">04</div><h3>Onboarding</h3><p>Access, tracking, and reporting set up in under two weeks.</p></div>
+      <div class="step"><div class="n">05</div><h3>Active Optimization</h3><p>Weekly testing cycles across your priority channels.</p></div>
+      <div class="step"><div class="n">06</div><h3>Quarterly Review</h3><p>We report results against the original audit — plainly.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap reveal" id="results">
+    <div class="section-head">
+      <span class="eyebrow">What Clients Say</span>
+      <h2>We'd rather you hear it from them.</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi">
+        <div><span class="stars">★★★★★</span><blockquote>"The audit alone paid for the engagement. We found $40K a quarter going to campaigns nobody was watching."</blockquote></div>
+        <div class="who">— Head of Growth, Fernbrook Home</div>
+      </div>
+      <div class="testi">
+        <div><span class="stars">★★★★★</span><blockquote>"First agency that told us what to stop doing before they told us what to start."</blockquote></div>
+        <div class="who">— VP Marketing, Vantage SaaS</div>
+      </div>
+      <div class="testi">
+        <div><span class="stars">★★★★★</span><blockquote>"Reporting is blunt in a good way. If something isn't working, they say so in week one, not month three."</blockquote></div>
+        <div class="who">— Founder, Cobalt Fitness</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap final-cta reveal" id="contact">
+    <span class="eyebrow" style="color:var(--teal);">Let's Look at Your Numbers</span>
+    <h2>Get your free audit, keep the roadmap either way.</h2>
+    <p>No pressure, no long-term contract. Just a clear picture of where your budget is working — and where it isn't.</p>
+    <a href="mailto:mariashahbazahmed01@gmail.com?subject=Free%20Marketing%20Audit%20Request" class="btn">Get Your Free Marketing Audit</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot"></span>Zenith Digital</div>
+        <p>Founded by Maria Shahbaz in Sialkot — a performance marketing team built around one idea: prove it before you scale it.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="#services">Paid Search</a>
+        <a href="#services">Paid Social</a>
+        <a href="#services">SEO &amp; Content</a>
+        <a href="#services">Lifecycle &amp; Email</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#results">Results</a>
+        <a href="#">Blog</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="#contact">Get an Audit</a>
+        <a href="tel:+92370541+54">0370 541+54</a>
+        <a href="mailto:mariashahbazahmed01@gmail.com">mariashahbazahmed01@gmail.com</a>
+        <a href="#" style="opacity:0.75; cursor:default;">Sialkot, Pakistan</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Zenith Digital. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Animate the leak gauge once it's in view
+  const gaugeNum = document.getElementById('gaugeNum');
+  const fillWaste = document.getElementById('fillWaste');
+  const fillWork = document.getElementById('fillWork');
+  let gaugeAnimated = false;
+  function animateGauge(){
+    if(gaugeAnimated) return;
+    gaugeAnimated = true;
+    fillWaste.style.width = '62%';
+    fillWork.style.width = '38%';
+    let n = 0;
+    const target = 62;
+    const step = () => {
+      n += 2;
+      if(n >= target){ gaugeNum.textContent = target + '%'; return; }
+      gaugeNum.textContent = n + '%';
+      requestAnimationFrame(() => setTimeout(step, 14));
+    };
+    step();
+  }
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        if(e.target.querySelector('#gaugeNum') || e.target.id === '') { /* noop */ }
+      }
+    });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // trigger gauge on load after a short beat (it's above the fold)
+  window.addEventListener('load', () => setTimeout(animateGauge, 400));
+</script>
+
+</body>
+</html>
+
